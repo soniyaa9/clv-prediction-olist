@@ -1,0 +1,10 @@
+Model,Imbalance,Best params,CV PR-AUC,Test PR-AUC,Test ROC-AUC
+Logistic Regression,None,{'C': 0.01},0.0414,0.0341,0.6375
+Logistic Regression,Class weights,{'C': 0.01},0.0336,0.0337,0.6351
+Logistic Regression,SMOTE,{'C': 0.01},0.039,0.0355,0.6493
+Random Forest,None,"{'max_depth': 6, 'min_samples_leaf': 5}",0.0386,0.031,0.6125
+Random Forest,Class weights,"{'max_depth': 6, 'min_samples_leaf': 20}",0.0247,0.0245,0.6175
+Random Forest,SMOTE,"{'max_depth': 6, 'min_samples_leaf': 5}",0.0345,0.0187,0.5459
+XGBoost,None,"{'learning_rate': 0.03, 'max_depth': 2}",0.0394,0.0319,0.6117
+XGBoost,Class weights,"{'learning_rate': 0.03, 'max_depth': 2}",0.0313,0.0263,0.605
+XGBoost,SMOTE,"{'learning_rate': 0.03, 'max_depth': 5}",0.0342,0.0183,0.5883

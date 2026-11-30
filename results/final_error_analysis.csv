@@ -1,0 +1,5 @@
+,frequency,recency_days,tenure_days,monetary_total,n_categories,review_avg,late_rate,n,frequency_mean
+Caught repeater (TP),1.0,44.0,60.0,169.21,1.0,5.0,0.0,48,1.562
+False alarm (FP),1.0,56.0,64.0,141.16,1.0,5.0,0.0,1766,1.288
+Missed repeater (FN),1.0,145.0,145.0,104.96,1.0,5.0,0.0,148,1.0
+Non-repeater,1.0,147.0,147.0,102.22,1.0,5.0,0.0,14773,1.0

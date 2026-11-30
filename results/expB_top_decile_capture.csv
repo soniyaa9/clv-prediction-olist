@@ -1,0 +1,7 @@
+,Top-10% revenue capture
+Baseline (mean),0.133
+Linear Regression,0.28
+Random Forest,0.219
+XGBoost,0.191
+SVR,0.174
+Random targeting,0.078
